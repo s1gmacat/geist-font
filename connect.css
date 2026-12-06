@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'Geist Pixel Circle';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixel-Circle.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Pixel Grid';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixel-Grid.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Pixel Line';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixel-Line.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Pixel Square';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixel-Square.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Pixel Triangle';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixel-Triangle.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Вариативный шрифт (Variable Font) */
+@font-face {
+  font-family: 'Geist Pixel';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@pixel/GeistPixelVF.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}

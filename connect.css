@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'Geist Serif';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@serif/GeistSerif-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Serif Heart';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@serif/GeistSerif-Heart.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Serif Square';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@serif/GeistSerif-Square.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Serif Triangle';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@serif/GeistSerif-Triangle.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Вариативный шрифт (Variable Font) */
+@font-face {
+  font-family: 'Geist Serif Variable';
+  src: url('https://cdn.jsdelivr.net/gh/s1gmacat/geist-font@serif/GeistSerifVF.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
